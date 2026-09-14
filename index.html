@@ -1,43 +1,257 @@
 <!DOCTYPE html>
-<html lang="da">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SmartLooper Studio — Privatlivspolitik</title>
+<title>SmartLooper Studio — Support &amp; Privacy</title>
 <style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 32px 20px 60px;
-    line-height: 1.6;
-    color: #2b2620;
+  :root {
+    --bg: #ffffff;
+    --panel: #f5f4f1;
+    --text: #241f1a;
+    --muted: #6f675e;
+    --rule: #e2ded7;
+    --accent: #1f7a5a;
   }
-  h1 { font-size: 1.6rem; }
-  h2 { font-size: 1.1rem; margin-top: 2em; }
-  .updated { color: #8a8177; font-size: 0.9rem; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16130f;
+      --panel: #1f1b16;
+      --text: #ece7e0;
+      --muted: #a49a8e;
+      --rule: #322c25;
+      --accent: #48d19d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 22px 80px;
+    line-height: 1.65;
+  }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 24px; margin-bottom: 8px; }
+  h1 { font-size: 1.75rem; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .tagline { color: var(--muted); margin: 0; }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 2.4em;
+    padding-top: 1.2em;
+    border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1rem; margin-top: 1.8em; margin-bottom: 0.4em; }
+  .updated { color: var(--muted); font-size: 0.9rem; }
+  .lang {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: -0.6em;
+  }
+  ul { padding-left: 1.2em; }
+  li { margin: 0.35em 0; }
+  .callout {
+    background: var(--panel);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 1.4em 0;
+  }
+  .callout p:first-child { margin-top: 0; }
+  .callout p:last-child { margin-bottom: 0; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 3.5em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
 </style>
 </head>
 <body>
 
-<h1>SmartLooper Studio — Privatlivspolitik</h1>
-<p class="updated">Senest opdateret: september 2026</p>
+<header>
+  <h1>SmartLooper Studio</h1>
+  <p class="tagline">A looper for musicians — capture a riff, build it up with overdubs.</p>
+</header>
 
-<p>SmartLooper Studio er en looper-app til musikere. Den er bevidst bygget uden server,
-uden brugerkonti og uden nogen form for sporing.</p>
+<p class="updated">Last updated: 14 September 2026</p>
 
-<h2>Mikrofon</h2>
-<p>Appen bruger mikrofonen til at optage dine loops og overdubs. Optagelserne bruges kun til
-det, du selv gør med dem i appen (afspilning, overdubbing, sletning), og forlader aldrig din
-enhed medmindre du selv aktivt deler et lag som lydfil via systemets egen delefunktion.</p>
+<!-- ============================ ENGLISH ============================ -->
 
-<h2>Hvilke data indsamler vi?</h2>
-<p>Ingen. SmartLooper Studio sender aldrig dine optagelser eller andre data nogen steder hen.
-Optagelser gemmes kun lokalt på din egen enhed, og forsvinder hvis du sletter appen. Et par
-enkle indstillinger (fx foretrukken mikrofon, metronom til/fra) gemmes også kun lokalt.</p>
+<h2>Support</h2>
+<p class="lang">English</p>
 
-<h2>Kontakt</h2>
-<p>Spørgsmål om denne app kan rettes til udvikleren via App Store-siden.</p>
+<p>SmartLooper Studio records loops and lets you layer overdubs on top of them, in time.
+It runs on iPhone and iPad, and includes an Apple&nbsp;Watch remote.</p>
+
+<h3>Getting help</h3>
+<p>For questions, bug reports or feature requests, use the developer contact link on the
+app's App&nbsp;Store page. When reporting a problem, it helps a great deal to include:</p>
+<ul>
+  <li>which device and iOS version you are on</li>
+  <li>whether you were using the built-in microphone, a USB audio interface, or Bluetooth</li>
+  <li>which recording mode you were in (Freeform or Quantize), and whether Multiply was on</li>
+  <li>what you heard versus what you expected</li>
+</ul>
+
+<h3>Getting the best results</h3>
+<ul>
+  <li>Use headphones or an audio interface. Recording through the built-in microphone while
+      the loop plays out of the speaker will capture the loop again, layer after layer.</li>
+  <li>A connected USB audio interface is selected automatically in preference to the
+      built-in microphone.</li>
+  <li>In Quantize mode, play along to the count-in and the click — the loop is locked to that
+      grid, so landing on it is what keeps later overdubs in time.</li>
+  <li>Freeform has no fixed length: play your riff, and the app finds the first hit and
+      suggests a tempo from what you played.</li>
+</ul>
+
+<h2>Privacy Policy</h2>
+<p class="lang">English</p>
+
+<div class="callout">
+  <p><strong>SmartLooper Studio has no accounts, no advertising, no analytics and no
+  third-party tracking of any kind.</strong> There is no server belonging to the developer,
+  and no data is collected about you or your use of the app.</p>
+</div>
+
+<h3>Microphone</h3>
+<p>The app uses the microphone (or a connected audio interface) to record your loops and
+overdubs. Recordings are written to the app's own storage on your device and are used only
+for what you do with them in the app — playing, overdubbing, adjusting, exporting or
+deleting them.</p>
+
+<h3>What is stored on your device</h3>
+<ul>
+  <li>Your recorded loop layers, as audio files in the app's own folder.</li>
+  <li>Saved Sets you create, and their audio.</li>
+  <li>Settings such as tempo, metronome preference, bar count and MIDI mappings.</li>
+</ul>
+<p>All of this stays on your device and is removed when you delete the app.</p>
+
+<h3>iCloud — only if you choose to share</h3>
+<p>The app includes an optional collaboration feature. It is off unless you use it. If you
+choose to share a Saved Set:</p>
+<ul>
+  <li>That set's audio and details are uploaded to <strong>your own private iCloud
+      database</strong>, using Apple's CloudKit. It is stored under your Apple&nbsp;ID, not
+      on any server belonging to the developer.</li>
+  <li>People you explicitly invite with a share link can open that set and its audio. Nobody
+      else can.</li>
+  <li>You can stop sharing or delete a shared project from within the app, which removes it
+      from iCloud.</li>
+</ul>
+<p>Loops you do not share are never uploaded anywhere. Apple's own
+<a href="https://www.apple.com/legal/privacy/">privacy policy</a> covers data held in
+iCloud.</p>
+
+<h3>Apple Watch</h3>
+<p>The Apple&nbsp;Watch app is a remote control. It sends only transport commands (record,
+play, overdub, stop) to the iPhone, and receives the current status back. No audio and no
+personal data are sent between them.</p>
+
+<h3>Bluetooth and MIDI</h3>
+<p>Bluetooth access is used solely to connect MIDI foot controllers and pedals so you can
+operate the app hands-free. It is not used to identify you or to determine your location.</p>
+
+<h3>Children</h3>
+<p>The app collects no personal data from anyone, including children.</p>
+
+<h3>Changes</h3>
+<p>If this policy changes, the revised version will be posted on this page with a new date
+above.</p>
+
+<!-- ============================ DANSK ============================ -->
+
+<h2>Support</h2>
+<p class="lang">Dansk</p>
+
+<p>SmartLooper Studio optager loops og lader dig lægge nye lag oven på dem, i takt. Den
+kører på iPhone og iPad og har en Apple&nbsp;Watch-fjernbetjening.</p>
+
+<h3>Sådan får du hjælp</h3>
+<p>Spørgsmål, fejl og ønsker kan sendes via udviklerens kontaktlink på appens
+App&nbsp;Store-side. Ved fejlmeldinger hjælper det meget, hvis du skriver:</p>
+<ul>
+  <li>hvilken enhed og iOS-version du bruger</li>
+  <li>om du brugte den indbyggede mikrofon, et USB-lydinterface eller Bluetooth</li>
+  <li>hvilken optageform du var i (Freeform eller Quantize), og om Multiply var slået til</li>
+  <li>hvad du hørte, kontra hvad du forventede</li>
+</ul>
+
+<h3>Sådan får du det bedste resultat</h3>
+<ul>
+  <li>Brug hovedtelefoner eller et lydinterface. Optager du gennem den indbyggede mikrofon
+      mens loopet spiller ud af højttaleren, optager du loopet igen, lag efter lag.</li>
+  <li>Et tilsluttet USB-lydinterface vælges automatisk frem for den indbyggede mikrofon.</li>
+  <li>I Quantize spiller du med på optællingen og klikket — loopet låses til det gitter, og
+      det er dét, der holder senere overdubs i takt.</li>
+  <li>Freeform har ingen fast længde: spil dit riff, så finder appen det første anslag og
+      foreslår et tempo ud fra det, du spillede.</li>
+</ul>
+
+<h2>Privatlivspolitik</h2>
+<p class="lang">Dansk</p>
+
+<div class="callout">
+  <p><strong>SmartLooper Studio har ingen brugerkonti, ingen reklamer, ingen analytics og
+  ingen form for sporing fra tredjepart.</strong> Der findes ingen server hos udvikleren, og
+  der indsamles ingen data om dig eller din brug af appen.</p>
+</div>
+
+<h3>Mikrofon</h3>
+<p>Appen bruger mikrofonen (eller et tilsluttet lydinterface) til at optage dine loops og
+overdubs. Optagelserne gemmes i appens eget område på din enhed og bruges kun til det, du
+selv gør med dem i appen — afspille, overdubbe, justere, eksportere eller slette.</p>
+
+<h3>Hvad gemmes på din enhed</h3>
+<ul>
+  <li>Dine optagede lag, som lydfiler i appens egen mappe.</li>
+  <li>De Saved Sets du opretter, og deres lyd.</li>
+  <li>Indstillinger som tempo, metronom, taktantal og MIDI-tildelinger.</li>
+</ul>
+<p>Det hele bliver på din enhed og fjernes, når du sletter appen.</p>
+
+<h3>iCloud — kun hvis du selv vælger at dele</h3>
+<p>Appen har en valgfri delefunktion. Den er slået fra, medmindre du bruger den. Vælger du at
+dele et Saved Set:</p>
+<ul>
+  <li>Uploades det sets lyd og oplysninger til <strong>din egen private
+      iCloud-database</strong> via Apples CloudKit. Det ligger under dit Apple-ID — ikke på
+      en server hos udvikleren.</li>
+  <li>Kun de personer, du selv inviterer med et delelink, kan åbne settet og dets lyd.</li>
+  <li>Du kan stoppe delingen eller slette et delt projekt inde i appen, hvilket fjerner det
+      fra iCloud.</li>
+</ul>
+<p>Loops, du ikke deler, uploades aldrig nogen steder. Apples egen
+<a href="https://www.apple.com/legal/privacy/">privatlivspolitik</a> dækker data i iCloud.</p>
+
+<h3>Apple Watch</h3>
+<p>Watch-appen er en fjernbetjening. Den sender kun transportkommandoer (optag, afspil,
+overdub, stop) til iPhonen og modtager status tilbage. Der sendes hverken lyd eller
+personlige oplysninger mellem dem.</p>
+
+<h3>Bluetooth og MIDI</h3>
+<p>Bluetooth bruges udelukkende til at forbinde MIDI-pedaler og fodcontrollere, så du kan
+betjene appen med hænderne fri. Det bruges ikke til at identificere dig eller til at
+bestemme din placering.</p>
+
+<h3>Børn</h3>
+<p>Appen indsamler ingen personoplysninger fra nogen, heller ikke børn.</p>
+
+<h3>Ændringer</h3>
+<p>Ændres denne politik, lægges den opdaterede version på denne side med en ny dato
+øverst.</p>
+
+<footer>
+  SmartLooper Studio — developed by Jesper H. Andersen.
+</footer>
 
 </body>
 </html>
